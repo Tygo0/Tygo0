@@ -43,7 +43,7 @@
 <br/>
 
 <p align="center">
-  <img src="github-metrics.svg" alt="tygo0 GitHub metrics" />
+  <img src="gitskins/heatmap.svg" alt="tygo0 GitHub metrics" />
 </p>
 
 </details>
