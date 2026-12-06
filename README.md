@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=tygo0&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F90560081%3Fu%3D08dc24716f2c9ab9013eb116e3f64f8ed77dd4ec%26v%3D4" alt="tygo0 hero visual" />
+  <img src="gitskins/hero.svg" alt="tygo0 hero visual" />
 </p>
 
 <p align="center"><b>Alperen Çiçek</b> · Computer Engineering Student<br/><sub>Whatever is worth doing is worth doing well.</sub></p>
@@ -11,7 +11,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=tygo0&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F90560081%3Fu%3D08dc24716f2c9ab9013eb116e3f64f8ed77dd4ec%26v%3D4" alt="tygo0 projects visual" />
+  <img src="gitskins/projects.svg" alt="tygo0 projects visual" />
 </p>
 
 - [detection-as-code](https://github.com/Tygo0/detection-as-code) · ★ 0 — Sigma detection rules proven against real telemetry recorded in Windows Sandbox and replayed with Chainsaw. Every rule is tested: fires on its attack, silent on a benign baseline.
@@ -23,7 +23,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=tygo0&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F90560081%3Fu%3D08dc24716f2c9ab9013eb116e3f64f8ed77dd4ec%26v%3D4" alt="tygo0 stack visual" />
+  <img src="gitskins/stack.svg" alt="tygo0 stack visual" />
 </p>
 
 </details>
@@ -33,7 +33,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=tygo0&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F90560081%3Fu%3D08dc24716f2c9ab9013eb116e3f64f8ed77dd4ec%26v%3D4" alt="tygo0 stats visual" />
+  <img src="gitskins/stats.svg" alt="tygo0 stats visual" />
 </p>
 
 </details>
@@ -53,7 +53,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=tygo0&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F90560081%3Fu%3D08dc24716f2c9ab9013eb116e3f64f8ed77dd4ec%26v%3D4" alt="tygo0 social visual" />
+  <img src="gitskins/social.svg" alt="tygo0 social visual" />
 </p>
 
 </details>
