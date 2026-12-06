@@ -45,7 +45,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=tygo0&theme=neon" alt="tygo0 contribution activity" />
+  <img src="github-metrics.svg" alt="tygo0 GitHub metrics" />
 </p>
 
 </details>
