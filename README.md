@@ -32,8 +32,6 @@
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
-<b>5</b> public repositories, <b>0</b> stars, <b>148</b> contributions in the last year, a longest streak of <b>5</b> days and <b>0</b> followers.
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=tygo0&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F90560081%3Fu%3D08dc24716f2c9ab9013eb116e3f64f8ed77dd4ec%26v%3D4" alt="tygo0 stats visual" />
 </p>
