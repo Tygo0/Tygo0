@@ -1,0 +1,34 @@
+name: GitSkins
+
+on:
+  schedule:
+    - cron: "15 0 * * *"   # daily, 03:15 Istanbul time
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download fresh GitSkins images
+        run: |
+          mkdir -p gitskins
+          AVATAR='https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F90560081%3Fu%3D08dc24716f2c9ab9013eb116e3f64f8ed77dd4ec%26v%3D4'
+          BASE='https://www.gitskins.com/api/section'
+          for s in hero projects stack stats heatmap social; do
+            # timestamp at the end skips any cached copy on their side
+            curl -fsSL "$BASE/$s?username=tygo0&theme=neon&avatar=$AVATAR&t=$(date +%s)" -o "gitskins/$s.svg"
+            # stop if GitSkins sent back something that isn't an SVG
+            grep -q "<svg" "gitskins/$s.svg" || { echo "$s is not an SVG"; head -c 300 "gitskins/$s.svg"; exit 1; }
+          done
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gitskins
+          git diff --cached --quiet || git commit -m "Refresh GitSkins images"
+          git push
